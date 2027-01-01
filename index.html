@@ -6,6 +6,9 @@
 <meta name="description" content="Lectura bíblica diaria de Vida Nueva Vigo, 2027">
 <meta property="og:title" content="La Biblia en un año · Vida Nueva Vigo">
 <meta property="og:description" content="Mira qué toca leer hoy y marca tu lectura.">
+<link rel="icon" type="image/png" sizes="48x48" href="favicon.png"><link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#e2c6a7">
+<meta property="og:image" content="https://90moser.github.io/biblia2027/preview.jpg"><meta property="og:url" content="https://90moser.github.io/biblia2027/"><meta name="apple-mobile-web-app-title" content="Biblia 2027">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap">
 <style>
 :root{color-scheme:light;--red:#b9202b;--blue:#1c56a3;--sun:#ffd24a;--bg:#fff;--ink:#1d1a16;--page:#fff;--page2:#f8f1e1;--line:#8b8374;--btn:#1d1a16;--btnt:#fff;--cover:#1d1a16}
@@ -19,6 +22,12 @@ button{font:inherit;color:inherit;cursor:pointer;min-height:52px;border-radius:1
 :focus-visible{outline:4px solid var(--blue);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style></head><body>
+<style>
+#splash{position:fixed;inset:0;z-index:9;background:#e2c6a7;display:grid;place-items:center;pointer-events:none;animation:out .4s 1.3s forwards}#splash img{width:min(78vw,380px);height:auto}
+@keyframes out{to{opacity:0;visibility:hidden}}
+@media (prefers-reduced-motion:reduce){#splash{display:none}}
+</style>
+<div id="splash"><img src="logo.jpg" width="480" height="480" alt="Iglesia Vida Nueva"></div>
 <style>
 #top{background:var(--sun)}
 .date{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:18px 0 12px}
